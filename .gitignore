@@ -1,0 +1,37 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Protect real client documents & generated outputs from accidental commits
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.txt
+!requirements.txt
+!samples/sample_bank_statement.pdf
+!samples/sample_bank_statement_expected.txt
+
+# Local working folders for client documents
+input/
+output/
+pdfs/
+statements/
+ocr_output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDE / OS / logs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

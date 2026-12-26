@@ -1,0 +1,6 @@
+03 Jan 2026  Client Payment - Contoso Retail Ltd                   4,250.00   14,250.00
+07 Jan 2026  Office Rent - Harbor Plaza Properties     2,100.00               12,150.00
+12 Jan 2026  Paper Stock - Acme Packaging Supply         875.50               11,274.50
+18 Jan 2026  Utility Bill - Sample Municipal Power       342.25               10,932.25
+24 Jan 2026  Client Payment - Fabrikam Logistics                   1,800.00   12,732.25
+29 Jan 2026  Bank Service Fee - Monthly Maintenance       25.00               12,707.25
